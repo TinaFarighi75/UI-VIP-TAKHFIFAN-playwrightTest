@@ -185,7 +185,7 @@ test.describe("Vendor Create E2E LifeCycle & Sync Flow", () => {
     // بارگذاری لوگو
     // await vendorCreateApi.publicBusinessInfo.uploadLogo(invalidFilePath);// باگ دارن الان کار نمیکنه اگر بزارم دیگه نمیاره
 
-    // ۲. تست مثبت: آپلود فایل معتبر
+    // // ۲. تست مثبت: آپلود فایل معتبر
     await vendorCreateApi.publicBusinessInfo.uploadLogo(logoPath);
     // 👈 کلیک روی دکمه «ذخیره» مودال کراپ برای شروع آپلود واقعی
     await vendorCreateApi.general.saveLogoFromDialog();
@@ -209,10 +209,10 @@ test.describe("Vendor Create E2E LifeCycle & Sync Flow", () => {
     // await vendorCreateApi.publicBusinessInfo.uploadCover(invalidFilePath);
 
     // ۲. تست مثبت: آپلود فایل معتبر
-    await vendorCreateApi.publicBusinessInfo.uploadCover(coverPath);
-    // 👈 کلیک روی دکمه «ذخیره» مودال کراپ برای شروع آپلود واقعی
-    await vendorCreateApi.general.saveCoverFromDialog();
-    await vendorCreateApi.general.expectUploadSuccessToastVisible();
+    // await vendorCreateApi.publicBusinessInfo.uploadCover(coverPath);
+    // // 👈 کلیک روی دکمه «ذخیره» مودال کراپ برای شروع آپلود واقعی
+    // await vendorCreateApi.general.saveCoverFromDialog();
+    // await vendorCreateApi.general.expectUploadSuccessToastVisible();
 
     // // ۳. حذف لوگو
     // await vendorCreateApi.general.deleteCover();

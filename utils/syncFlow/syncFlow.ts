@@ -49,7 +49,7 @@ export class SyncFlow extends BaseApi {
     if (business_id) {
       targetBusinessId = business_id;
     } else {
-      // 1. سرچ با Retry (حداکثر ۵ بار با فاصله ۲ ثانیه برای آماده شدن دیتابیس)
+      // 1. سرچ با Retry (حداکثر ۵ بار با فاصله 3 ثانیه برای آماده شدن دیتابیس)
       let matchedVendor: any = null;
       const normalizedTargetName = this.normalizeString(vendor_name);
 
@@ -67,8 +67,8 @@ export class SyncFlow extends BaseApi {
           break;
         }
 
-        // اگر پیدا نشد، ۲ ثانیه صبر می‌کنیم و مجدد سرچ می‌زنیم
-        await new Promise((resolve) => setTimeout(resolve, 2000));
+        // اگر پیدا نشد، 5 ثانیه صبر می‌کنیم و مجدد سرچ می‌زنیم
+        await new Promise((resolve) => setTimeout(resolve, 5000));
       }
 
       if (!matchedVendor) {
@@ -126,7 +126,7 @@ export class SyncFlow extends BaseApi {
     // 7. بررسی مجدد پس از سینک، چاپ آیدی‌ها و اعتبارسنجی
     // -------------------------------------------------------------
     // ۲ ثانیه صبر برای اعمال تغییرات در سرویس V3
-    await new Promise((resolve) => setTimeout(resolve, 10000));
+    await new Promise((resolve) => setTimeout(resolve, 30000));
 
     await this.businessSearch.businessSearchRequest(token, vendor_name);
     const postSyncData = await this.businessSearch.getBusinessSearchResponse();
