@@ -1,6 +1,6 @@
 // utils/vendor/createPackageButton/createPackageButton.ts
 import { expect, type Locator, type Page } from "@playwright/test";
-
+import { urls } from "../../../test-data/url-data";
 import { ceatePackageButtonElements } from "./createPackageButton-element";
 import type { CreatePackageButtonElements } from "./createPackageButton-type";
 
@@ -67,5 +67,11 @@ export class CreatePackageButton {
   async openCreatePackageFlow(): Promise<void> {
     await this.waitForCreatePackageButtonVisible();
     await this.clickCreatePackageButton();
+  }
+  /**
+   * سناریو : رفتن به صفحه ادیت بیزینس
+   */
+  async goToEditBusinessPage(businessId: string | number): Promise<void> {
+    await this.page.goto(urls.urlEditBusiness(businessId));
   }
 }
