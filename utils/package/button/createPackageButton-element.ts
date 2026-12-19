@@ -4,5 +4,8 @@ import type { CreatePackageButtonElements } from "./createPackageButton-type";
 export const ceatePackageButtonElements = (
   page: Page,
 ): CreatePackageButtonElements => ({
-  cratePackageButton: page.getByText("ساخت آگهی تخفیف"),
+  cratePackageButton: page.getByRole("link", {
+    name: "ساخت آگهی تخفیف",
+    exact: true,
+  }),
 });

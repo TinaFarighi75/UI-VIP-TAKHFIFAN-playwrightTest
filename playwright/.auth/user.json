@@ -2,20 +2,20 @@
   "cookies": [
     {
       "name": "_ga",
-      "value": "GA1.2.286558736.1792422771",
+      "value": "GA1.2.1284639031.1796657997",
       "domain": ".takhfifan.com",
       "path": "/",
-      "expires": 1826982771.073538,
+      "expires": 1831217997.129625,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "_gid",
-      "value": "GA1.2.1128629572.1792422771",
+      "value": "GA1.2.1008754925.1796657997",
       "domain": ".takhfifan.com",
       "path": "/",
-      "expires": 1792509171,
+      "expires": 1796744397,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -25,7 +25,7 @@
       "value": "1",
       "domain": ".takhfifan.com",
       "path": "/",
-      "expires": 1792422831,
+      "expires": 1796658057,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -37,7 +37,7 @@
       "localStorage": [
         {
           "name": "user",
-          "value": "{\"user\":{\"id\":311464,\"email\":\"tinafarighi75@gmail.com\",\"mobile\":null,\"authentication_token\":\"uzYRTcxmw56FeG5C24xA\",\"role_name\":\"admin\",\"access_new_panel\":false,\"login_url\":\"https://stgiran-vip.takhfifan.com/panel/redirect/?token=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKbGVIQWlPakUzT1RJME1qTXdOekFzSW5WelpYSmZhV1FpT2pNeE1UUTJOQ3dpWlcxaGFXd2lPaUowYVc1aFptRnlhV2RvYVRjMVFHZHRZV2xzTG1OdmJTSjkuRThFTUhpX0FKNWdLYllVNkFGQmNCdkVaSF83QUQ1OWJaRFh3QWVQUDJ2aw==\",\"sign_in_count\":56590,\"renderer_token\":\"Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJlNDdjMGRiNi1iNTAzLTQ4ZmQtODRhYy0yNzAyZDRkYjU0YmQiLCJzdWIiOiIxMCIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc5MjQyMjc3MCwiZXhwIjoxNzkyNDI2MzcwfQ.OQsLA-Gl1i8XFsOluLRtIrslsr1va5wrk05YoyFHgkk\"}}"
+          "value": "{\"user\":{\"id\":311464,\"email\":\"tinafarighi75@gmail.com\",\"mobile\":null,\"authentication_token\":\"uzYRTcxmw56FeG5C24xA\",\"role_name\":\"admin\",\"access_new_panel\":false,\"login_url\":\"https://stgiran-vip.takhfifan.com/panel/redirect/?token=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKbGVIQWlPakUzT1RZMk5UZ3lPVFlzSW5WelpYSmZhV1FpT2pNeE1UUTJOQ3dpWlcxaGFXd2lPaUowYVc1aFptRnlhV2RvYVRjMVFHZHRZV2xzTG1OdmJTSjkuT2tLOHF3bEhEb2loNjIzc3lWNjRIQkNnMkRsY0xEdmpZVE1jLXh5ZWtfRQ==\",\"sign_in_count\":70403,\"renderer_token\":\"Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJlNDdjMGRiNi1iNTAzLTQ4ZmQtODRhYy0yNzAyZDRkYjU0YmQiLCJzdWIiOiIxMCIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc5NjY1Nzk5NiwiZXhwIjoxNzk2NjYxNTk2fQ.I0LQ5te_xs9W7QZ_hTQTyMzOkJTXJE6yS4GD3ryhRBo\"}}"
         },
         {
           "name": "persist:root",

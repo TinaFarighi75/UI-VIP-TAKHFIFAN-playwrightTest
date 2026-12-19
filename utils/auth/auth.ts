@@ -31,6 +31,10 @@ export class Auth extends BaseApi {
       throw new Error("No response found. Call loginRequest first.");
     }
 
+    const contentType = this.response.headers()["content-type"] ?? "";
+    if (!this.response.ok() || !contentType.toLowerCase().includes("json")) {
+      throw new Error(`Admin API login failed: HTTP ${this.response.status()}, content-type ${contentType || "(missing)"}`);
+    }
     const responseJson = await this.response.json();
 
     return {

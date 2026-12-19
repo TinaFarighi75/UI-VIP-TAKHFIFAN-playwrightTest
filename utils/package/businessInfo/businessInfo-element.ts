@@ -11,9 +11,11 @@ export const createPackageBusinessInfoElements = (
     name: "اطلاعات کسب و کار",
   }),
   createPackegaeBusinessInfoName: page.getByRole("textbox", {
-    name: "businessName",
+    name: "* نام کسب و کار",
+    exact: true,
   }),
   createPackegaeBusinessInfoCategory: page.getByRole("textbox", {
-    name: "category",
+    name: "* دسته بندی",
+    exact: true,
   }),
 });

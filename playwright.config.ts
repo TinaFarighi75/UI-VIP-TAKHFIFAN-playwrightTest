@@ -111,7 +111,17 @@ export default defineConfig({
         storageState: "playwright/.auth/user.json",
       },
       dependencies: ["setup"],
-      testIgnore: /.*auth\.setup\.ts/, // جلوی اجرای دوباره setup در این پروژه رو می‌گیره
+      testIgnore: [/.*auth\.setup\.ts/, /[\\/]EditPackage[\\/]/],
+    },
+    {
+      name: "chromium-edit-package",
+      testMatch: /[\\/]EditPackage[\\/].*\.spec\.ts$/,
+      workers: 1,
+      use: {
+        ...devices["Desktop Chrome"],
+        storageState: "playwright/.auth/user.json",
+      },
+      dependencies: ["setup"],
     },
   ],
 });

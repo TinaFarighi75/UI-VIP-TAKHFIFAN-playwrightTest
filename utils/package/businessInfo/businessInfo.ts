@@ -48,7 +48,9 @@ export class CreatePackageBusinessInfo {
   //---------------------------ASSERTIONS-------------------------------------
 
   async expectBusinessInfoNameNotEmpty(): Promise<void> {
-    await expect(this.getCreatePackageBusinessInfoName()).not.toHaveValue("");
+    await expect(this.getCreatePackageBusinessInfoName()).toHaveValue(/\S/, {
+      timeout: 30_000,
+    });
   }
 
   async expectBusinessInfoNameValue(businessName: string): Promise<void> {
@@ -60,6 +62,7 @@ export class CreatePackageBusinessInfo {
   async expectBusinessInfoCategoryNotEmpty(): Promise<void> {
     await expect(this.getCreatePackageBusinessInfoCategory()).not.toHaveValue(
       "",
+      { timeout: 30_000 },
     );
   }
 
